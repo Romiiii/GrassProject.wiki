@@ -5,7 +5,7 @@
 * The GPU should output the seed texture (which is now shown in IMGUI as the third image)
 * We should not execute generatePerlinNoise() every frame (only on pushing 'generate')
 
-# 11/01/2021
+# 12/01/2021
 
 RESULTS !!!!!!!!!!
 Res: 512x512
