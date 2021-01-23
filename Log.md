@@ -13,3 +13,10 @@ CPU: 48.285 ms
 GPU: 0.405 ms
 
 * Investigate why the framerate is so low (It's not GPU Perlin Noise PRESUMABLY)
+
+# 23/01/2021
+
+* Fixed performance (it was the PerlinCPU being called every frame)
+* Uploaded the perlin noise texture to blades.vert
+* The grass moves in steps 
+* Next time: Figure out why the grass is not moving smoothly, probably has to do with the fact that we aren't treating the perlinNoise as a texture, but as an imageTexture!
