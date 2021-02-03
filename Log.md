@@ -20,3 +20,8 @@ GPU: 0.405 ms
 * Uploaded the perlin noise texture to blades.vert
 * The grass moves in steps 
 * Next time: Figure out why the grass is not moving smoothly, probably has to do with the fact that we aren't treating the perlinNoise as a texture, but as an imageTexture!
+
+# 03/02/2021
+
+* Changed the perlinNoise imageTexture into a Texture, this made the sampling smoother (because the Texture going from 0-1 works better than the imageTexture going from 0-512)
+* Maybe it will be helpful to visualize the perlinNoise Texture on the patch for debugging purposes 
