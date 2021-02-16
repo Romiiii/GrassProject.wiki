@@ -25,3 +25,9 @@ GPU: 0.405 ms
 
 * Changed the perlinNoise imageTexture into a Texture, this made the sampling smoother (because the Texture going from 0-1 works better than the imageTexture going from 0-512)
 * Maybe it will be helpful to visualize the perlinNoise Texture on the patch for debugging purposes 
+
+# 16/02/2021
+
+* Started implementing the visualization of the perlinNoise texture on the patch for debugging purposes
+* Cleaned the code
+* Removed warnings
