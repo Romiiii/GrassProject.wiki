@@ -31,3 +31,16 @@ GPU: 0.405 ms
 * Started implementing the visualization of the perlinNoise texture on the patch for debugging purposes
 * Cleaned the code
 * Removed warnings
+
+# 27/02/2021
+
+* Finished implementing the visualization of the perlinNoise texture on the patch for debugging purposes
+* Tried to debug the wind
+  * We think the problem might be the way the compute texture gets mapped to the grass blades (since they're all moving in the same direction at the same time, they might all just be sampling the same pixel)
+  * We played with rendering the UVs (actual_pos and texture_pixel) as vertex colors (the blades might not be sampling the correct positions)
+  * Also tested how a checkerpattern influences the wind (this introduced twitching and was not helpful)
+  * We removed the random rotations on the blades for simplicity
+
+Suggestions:
+* Look at hand-in where the sampling the perlin noise worked
+* Try to render actual_pos as the vertex colors of the blades to ensure that happens correctly
