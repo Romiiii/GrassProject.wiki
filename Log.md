@@ -44,3 +44,7 @@ GPU: 0.405 ms
 Suggestions:
 * Look at hand-in where the sampling the perlin noise worked
 * Try to render actual_pos as the vertex colors of the blades to ensure that happens correctly
+
+# 06/04/2021
+
+* Continued working on the BUG with the perlin noise, we tried to solve it by looking at rendering the vertex positions as colors. We saw that it seems like x and z are flipped (so possibly a * -1 or swap of columns and rows somewhere)..... (magic)
