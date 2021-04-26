@@ -48,3 +48,8 @@ Suggestions:
 # 06/04/2021
 
 * Continued working on the BUG with the perlin noise, we tried to solve it by looking at rendering the vertex positions as colors. We saw that it seems like x and z are flipped (so possibly a * -1 or swap of columns and rows somewhere)..... (magic)
+
+
+# 26/04/2021
+
+* It seems that in the fragment shader the coordinates go from (0,0) (bottom left) to (20,20) (top right)
