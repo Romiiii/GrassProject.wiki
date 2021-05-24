@@ -53,3 +53,10 @@ Suggestions:
 # 26/04/2021
 
 * It seems that in the fragment shader the coordinates go from (0,0) (bottom left) to (20,20) (top right)
+
+# 24/05/2021
+
+* Fixed the eternal bug!!!!! Now perlin noise works
+* Added a button to switch between perlin noise and checker mode
+* Made swayReach for perlin noise
+* Possible bugs: perlinSampleScale does not work
