@@ -60,3 +60,11 @@ Suggestions:
 * Added a button to switch between perlin noise and checker mode
 * Made swayReach for perlin noise
 * Possible bugs: perlinSampleScale does not work
+
+# 05/06/2021
+
+* BufferSizes! Always overshoot, lesson learned. perlinSampleScale was not getting picked up by the shader, cause the name was cut.
+* Added error messages for uniform names
+* Made debug grass placement, they are now in a line
+* We added perlinSampleScale to the texture on the patch
+* New problem: If perlinSampleScale is changed it is relative to the texture on the patch, but blades are getting transformed relative to world space. We need to figure out how to get the two to correlate, so that the blades reflect the same pattern as the texture on the patch in their transformation.
