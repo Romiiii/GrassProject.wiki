@@ -68,3 +68,20 @@ Suggestions:
 * Made debug grass placement, they are now in a line
 * We added perlinSampleScale to the texture on the patch
 * New problem: If perlinSampleScale is changed it is relative to the texture on the patch, but blades are getting transformed relative to world space. We need to figure out how to get the two to correlate, so that the blades reflect the same pattern as the texture on the patch in their transformation.
+
+# 21/06/2021
+
+What we did:
+* Fix the mapping between the texture on the patch and the blades that are relative to world space (only works when PerlinSampleScale = 1.0f) 
+* Added Harry Styles Settings
+
+Next time:
+* Fix the mapping for other values of the PerlinSampleScale
+* There seems to be an empty checker cell at the side of the patch
+* Remove Wind Direction for this milestone
+* Get the light to work again
+
+Not too distant future:
+* Think about branching and doing the God Of War thing
+
+
