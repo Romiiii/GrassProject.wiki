@@ -84,4 +84,15 @@ Next time:
 Not too distant future:
 * Think about branching and doing the God Of War thing
 
+# 10/07/2021
+
+What we did:
+* Fix the mapping between the texture on the patch and the blades that are relative to world space, now works for all values of PerlinSampleScale BUT only for a single patch
+* The empty checker cell was just us being stupid, it was correct in fact
+* Removed Wind Direction
+* Made the menu pretty 
+
+Next time:
+* Make PerlinSampleScale work for all patches
+* Get the light to work again
 
