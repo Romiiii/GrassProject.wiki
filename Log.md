@@ -96,3 +96,18 @@ Next time:
 * Make PerlinSampleScale work for all patches
 * Get the light to work again
 
+
+# 21/07/2021
+
+What we did:
+* Fixed lights
+* Added option to visualize texture
+* Changed vertex color of index 0 of grass to blue
+* Cleaned shaderz
+
+Next time:
+* Make PerlinSampleScale work for all patches
+* Make sure alignment works across wind direction (checker pattern does not match with how grass blades bend)
+
+
+
