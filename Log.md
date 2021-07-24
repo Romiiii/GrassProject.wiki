@@ -109,5 +109,22 @@ Next time:
 * Make PerlinSampleScale work for all patches
 * Make sure alignment works across wind direction (checker pattern does not match with how grass blades bend)
 
+# 24/07/2021
+
+What we did:
+* Made PerlinSampleScale work for all patches
+* Made sure alignment works across wind direction (checker pattern does not match with how grass blades bend)
+* Added option for debugBlades (blue is the vertex the pivot vertex that decides when the blades turn, the color at the tip is the sampled color from the noise texture)
+
+IT LOOKS AWESOME NOW 
+
+Homework:
+* Read the paper
+
+Next time:
+* Get prettier models for grass & patch
+* Start thinking about the paper
+
+
 
 
