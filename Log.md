@@ -125,6 +125,15 @@ Next time:
 * Get prettier models for grass & patch
 * Start thinking about the paper
 
+# 07/08/2021
+
+What we did:
+* Made the grass model prettier
+
+Next time:
+* Get a better texture for the patch
+* Continue thinking about the paper
+
 
 
 
