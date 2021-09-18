@@ -134,6 +134,37 @@ Next time:
 * Get a better texture for the patch
 * Continue thinking about the paper
 
+# 18/09/2021
+
+What we did:
+* Refactored to use Texture class
+* Designed the documentation guide
+
+Documentation homework:
+
+Person 1
+* scene
+* scene_object
+* scene_object_arrays
+* scene_object_indexed
+* scene_object_instanced
+* camera
+* debug
+* glmutils
+* patch
+* perlin_noise
+* general documentation 
+* video
+
+
+Person 2
+* main
+* texture
+* shader
+* shader_program
+* primitives
+* util
+* menu (tooltips)
 
 
 
