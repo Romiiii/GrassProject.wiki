@@ -1,4 +1,4 @@
-# Example of documentation for a function:
+# Example of documentation for a function
 
 Use doxygen
 
