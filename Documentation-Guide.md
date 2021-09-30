@@ -1,7 +1,7 @@
 # Example of documentation for a function
 
-Use doxygen
-Leave a newline between function definitions
+Use doxygen \newline
+Leave a single newline between function definitions
 
 ```cpp
 /**
