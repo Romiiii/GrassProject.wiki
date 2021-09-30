@@ -3,12 +3,12 @@
 Use doxygen
 
 ```cpp
-	/**
-	 * \brief Loads a 2D texture from a specified file.
-	 * \param fileName texture's filename
-	 * \param alpha set to true if alpha channel should be read from texture
-	 * \return textureID
-	 */
+/**
+* \brief Loads a 2D texture from a specified file.
+* \param fileName texture's filename
+* \param alpha set to true if alpha channel should be read from texture
+* \return textureID
+*/
 	unsigned int loadTexture(const std::string &fileName, bool alpha = true);
 ```
 
