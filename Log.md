@@ -166,5 +166,12 @@ Person 2
 * util
 * menu (tooltips)
 
+# 02/10/2021
 
+What we did:
+* Added tooltips
+* Discussed the documentation
+* Renamed the compute shader to perlin_noise.comp (very important!!)
 
+Homework:
+Read the paper (again)
