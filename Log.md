@@ -175,3 +175,12 @@ What we did:
 
 Homework:
 Read the paper (again)
+
+# 24/10/2021
+
+What we did:
+* Created release for Perlin Noise on GPU
+* Implemented the functions from "Real-Time Fluid Dynamics for Games"
+
+Next time:
+* Check value for N (may need to do +2 somewhere, since allocation follow Mike Ash and he does this differently)
