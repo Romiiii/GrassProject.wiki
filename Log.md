@@ -184,3 +184,13 @@ What we did:
 
 Next time:
 * Check value for N (may need to do +2 somewhere, since allocation follow Mike Ash and he does this differently)
+
+
+# 14/11/2021
+
+What we did:
+* Integrated fluid simulation to the rest
+* Added the visualization to the menu
+
+Next time:
+* Fix the visualization going to red when simulating in the while loop (might also happen with just clicking)
