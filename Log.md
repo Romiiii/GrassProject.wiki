@@ -192,5 +192,5 @@ What we did:
 * Integrated fluid simulation to the rest
 * Added the visualization to the menu
 
-Next time:
+Next time (27/11 at 11:00):
 * Fix the visualization going to red when simulating in the while loop (might also happen with just clicking)
