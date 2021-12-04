@@ -192,5 +192,15 @@ What we did:
 * Integrated fluid simulation to the rest
 * Added the visualization to the menu
 
-Next time (27/11 at 11:00):
+Next time (04/12 at 10:00):
 * Fix the visualization going to red when simulating in the while loop (might also happen with just clicking)
+
+# 04/12/2021
+
+What we did:
+* Added debugging textures for the fluid grid simulation (density, velx & vely) to render onto the patch
+* Broke how the perlin noise renders on the patch (it is not centered anymore)
+
+Next time:
+* Fix the visualization going to red when simulating in the while loop (might also happen with just clicking)
+* Fix the rendering onto patch (probably something with the mapping)
