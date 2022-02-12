@@ -203,4 +203,16 @@ What we did:
 
 Next time:
 * Fix the visualization going to red when simulating in the while loop (might also happen with just clicking)
-* Fix the rendering onto patch (probably something with the mapping)
+* Fix the rendering onto patch of FluidGrid (probably something with the mapping)
+
+# 12/02/2022
+
+What we did:
+* Updated ImGUI
+* Found out why the FluidGrid texture wasn't rendered in the center
+
+Next time:
+* Find out why the FluidGrid texture doesn't zoom in the center
+* Fix the visualization going to red when simulating in the while loop (might also happen with just clicking), it also teleports randomly and disappears over time
+* Make the grass listen to the FluidGrid
+* Fix the skybox
