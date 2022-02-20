@@ -216,3 +216,14 @@ Next time:
 * Fix the visualization going to red when simulating in the while loop (might also happen with just clicking), it also teleports randomly and disappears over time
 * Make the grass listen to the FluidGrid
 * Fix the skybox
+
+# 20/02/2022
+
+What we did:
+* Now the zoom in IMGUI matches the zoom on the patch and the blades.
+
+Next time:
+* Fix the visualization going to red when simulating in the while loop (might also happen with just clicking), it also teleports randomly and disappears over time
+* Make the grass listen to the FluidGrid
+* Fix the skybox
+
