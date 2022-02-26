@@ -227,3 +227,13 @@ Next time:
 * Make the grass listen to the FluidGrid
 * Fix the skybox
 
+# 26/02/2022
+
+What we did:
+* Fix the skybox
+* Started on making grass listen to the FluidGrid
+
+Next time
+* Continue making the grass listen to the FluidGrid
+* Fix the visualization going to red when simulating in the while loop (might also happen with just clicking), it also teleports randomly and disappears over time
+
