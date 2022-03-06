@@ -237,3 +237,16 @@ Next time
 * Continue making the grass listen to the FluidGrid
 * Fix the visualization going to red when simulating in the while loop (might also happen with just clicking), it also teleports randomly and disappears over time
 
+
+#06/03/2022
+
+What we did:
+* Added button for showing/hiding light
+* Refactoring the patch position to range from 0 to 1 and defiving everything
+
+Next time:
+* Continue defiving (the scaling seems to be correct, but the UVs seem flipped)
+* Continue making the grass listen to the FluidGrid
+* Fix the visualization going to red when simulating in the while loop (might also happen with just clicking), it also teleports randomly and disappears over time
+
+
