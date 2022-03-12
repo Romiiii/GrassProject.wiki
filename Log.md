@@ -238,7 +238,7 @@ Next time
 * Fix the visualization going to red when simulating in the while loop (might also happen with just clicking), it also teleports randomly and disappears over time
 
 
-#06/03/2022
+# 06/03/2022
 
 What we did:
 * Added button for showing/hiding light
