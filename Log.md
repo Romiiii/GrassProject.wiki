@@ -249,4 +249,10 @@ Next time:
 * Continue making the grass listen to the FluidGrid
 * Fix the visualization going to red when simulating in the while loop (might also happen with just clicking), it also teleports randomly and disappears over time
 
+# 12/03/2022
+ * Fix patch Uvs. The patch Uvs were flipped (x = y and y = x), now that is fixed.
+ * Camera changes. Camera now can go to ground level y = 0, and we always subtract 90 from the yaw so that
+    yaw = 0 points forward down -Z.
+ * Bf-cull on patch. We now use backface culling on patches, for no real reason :smile:
+
 
