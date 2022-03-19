@@ -255,4 +255,12 @@ Next time:
     yaw = 0 points forward down -Z.
  * Bf-cull on patch. We now use backface culling on patches, for no real reason :smile:
 
+# 19/03/2022
+
+What we did:
+* Went over blades.vert and removed fives
+
+Next time:
+* Fix the weird stuff with WindX and WindY, Perlin Noise does not get applied to blades correctly
+
 
