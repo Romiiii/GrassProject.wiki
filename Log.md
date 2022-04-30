@@ -263,4 +263,15 @@ What we did:
 Next time:
 * Fix the weird stuff with WindX and WindY, Perlin Noise does not get applied to blades correctly
 
+# 30/04/2022
+
+What we did:
+* Fixed the weird stuff with WindX and WindY, Perlin Noise gets applied to blades correctly
+* Fixed ambient light on the blades
+* Made ambient light independent of the color of the light source
+* Fixed swapping between simulation modes (checker board simulation mode was missing WindY)
+
+Next time:
+* Pass the patch size to the shaders
+* Map the perlin noise to the world instead of one patch
 
