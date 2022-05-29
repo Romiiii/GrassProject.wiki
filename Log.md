@@ -275,3 +275,17 @@ Next time:
 * Pass the patch size to the shaders
 * Map the perlin noise to the world instead of one patch
 
+# 29/05/2022
+
+What we did:
+* Fluid grid works! (There may still be bugs who knows)
+* Added TEMPORARY solution to unbinding textures!
+* Visualize fluid grid on texture
+* Made small tool for adding forces to fluid grid
+
+
+Next time:
+* Make grass obey fluid grid!
+* Pass the patch size to the shaders
+* Map the perlin noise to the world instead of one patch
+* Fix the TEMPORARY solution to unbinding textures!
