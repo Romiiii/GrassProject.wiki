@@ -289,3 +289,15 @@ Next time:
 * Pass the patch size to the shaders
 * Map the perlin noise to the world instead of one patch
 * Fix the TEMPORARY solution to unbinding textures!
+
+# 06/06/2022
+
+What we did:
+* Fluid grid blade application
+* Added permanent solution to unbinding textures!
+
+Next time:
+* Pass the patch size to the shaders
+* Map the perlin noise to the world instead of one patch
+* Separate wind settings for different simulation modes!
+* Less spiky grass (Find solution to very low velocity values)
