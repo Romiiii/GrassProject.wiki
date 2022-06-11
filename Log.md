@@ -301,3 +301,15 @@ Next time:
 * Map the perlin noise to the world instead of one patch
 * Separate wind settings for different simulation modes!
 * Less spiky grass (Find solution to very low velocity values)
+
+# 11/06/2022
+
+What we did:
+* Refactor GUI
+* Make fluid grid use delta time instead of just hardcoded 0.1.
+* Add velocity multiplier and clamp to make fluid grid look better with its low values. (Fixes spiky grass)
+* Separate wind settings for different simulation modes
+
+Next time:
+* Pass the patch size to the shaders
+* Map the perlin noise to the world instead of one patch
