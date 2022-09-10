@@ -313,3 +313,17 @@ What we did:
 Next time:
 * Pass the patch size to the shaders
 * Map the perlin noise to the world instead of one patch
+
+# 10/09/2022
+
+What we did:
+* Pause button
+* Somewhat fix jittery fluid grid via filtering
+* Pass in patchSize to shaders instead of hardcoding 10
+
+
+Next time:
+* Map the perlin noise to the world instead of one patch
+* Map the fluid grid to the world instead of one patch
+* Expand time controls (and gui)
+
