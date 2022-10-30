@@ -321,9 +321,20 @@ What we did:
 * Somewhat fix jittery fluid grid via filtering
 * Pass in patchSize to shaders instead of hardcoding 10
 
-
 Next time:
 * Map the perlin noise to the world instead of one patch
 * Map the fluid grid to the world instead of one patch
 * Expand time controls (and gui)
+
+# 30/10/2022
+
+What we did:
+* Map the perlin noise to the world instead of one patch
+* Map the fluid grid to the world instead of one patch
+* Moved textureScale from perlinConfig to config
+
+Next time:
+* Investigate the sliver in Checker pattern when its mapped to 81 patches
+* Expand time controls (and gui)
+
 
