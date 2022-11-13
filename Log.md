@@ -337,4 +337,16 @@ Next time:
 * Investigate the sliver in Checker pattern when its mapped to 81 patches
 * Expand time controls (and gui)
 
+# 13/11/2022
 
+What we did:
+* Refactor checker pattern generation
+* Refactor imgui wind settings
+* Remove unused UVS
+* Try to debug the checker pattern not aligning with full 81 tile view. This is probably not just a checker pattern issue!!!
+    * As can be seen by viewing the cyan tile in bottom left, the halfWorldWidth mapping seems to function, so it's not the mapping!
+
+
+Next time:
+* Continue debugging the issue above
+* Get back on fluid grid?
