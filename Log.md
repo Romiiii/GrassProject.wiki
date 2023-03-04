@@ -350,3 +350,14 @@ What we did:
 Next time:
 * Continue debugging the issue above
 * Get back on fluid grid?
+
+# 04/03/2023
+
+What we did:
+* Camera refactor with UP/DOWN controls on Q/E
+* Change defaults to Checker pattern, 81 tiles, visualize texture on patch for debugging.
+* Comment out debugging code in 'Patch.frag' because it was confusing
+
+Next time:
+* Figure out why we have to set windX & windY textures to default on Checker Pattern, when we don't for Perlin Noise.
+* Fix sliver issue🙃
