@@ -361,3 +361,14 @@ What we did:
 Next time:
 * Figure out why we have to set windX & windY textures to default on Checker Pattern, when we don't for Perlin Noise.
 * Fix sliver issue🙃
+
+# 11/03/2023
+
+What we did:
+* Fix sliver issue
+* Finish world space patch/blade mapping by moving from halfWorldWidth to worldMin/worldMax.
+
+Next time:
+* Figure out why we have to set windX & windY textures to default on Checker Pattern, when we don't for Perlin Noise.
+* Get back on FluidGrid!
+* Disable Debug Settings!
