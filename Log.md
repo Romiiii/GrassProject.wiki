@@ -1,5 +1,18 @@
 # Log
 
+
+## 18/03/2023
+
+What we did:
+* Figured out why we have to set windX & windY textures to default on Checker Pattern, when we don't for Perlin Noise.
+* Seperated Perlin Noise and Checker Pattern generation.
+* Cleaned up a bunch of stuff (look at commits if you want more details)
+
+Next time:
+* Get back on FluidGrid!
+* Disable Debug Settings!
+
+
 ## 11/03/2023
 
 What we did:
