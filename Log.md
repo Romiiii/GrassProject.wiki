@@ -3,7 +3,7 @@
 ## 25/03/2023
 
 **What we did:**
-* Wasted some time on a Daniel only graphics artifact issue. He will look into it on his own time, to not waste company resources.
+* Wasted some time on a Daniel-only graphics artifact issue. He will look into it on his own time, to not waste company resources.
 * Changed ambient lighting to also be affected by object color. 
 * Change debug settings to default to Fluid Grid
 
