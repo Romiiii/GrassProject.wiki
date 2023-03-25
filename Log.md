@@ -1,5 +1,17 @@
 # Log
 
+## 25/03/2023
+
+What we did:
+* Wasted some time on a Daniel only graphics artifact issue. He will look into it on his own time, to not waste company resources.
+* Changed ambient lighting to also be affected by object color. 
+* Change debug settings to default to Fluid Grid
+
+Next time:
+* Look into Fluid Grid precision. It seems that it gets jittery with even a 10x multiply, which means we don't get smooth motion on the blades. This multiply is an issue, since just moving by 1 doesn't really move the grass enough to look good.
+
+Homework:
+* Read the paper again... RIP.
 
 ## 18/03/2023
 
