@@ -1,5 +1,21 @@
 # Log
 
+## 08/04/2023
+
+**What we did:**
+* Improved Fluid Grid jitteriness by solving a silly sampling issue where it sampled 9 tiles, but only divided by 3.
+* Moved Fluid Grid settings from the Settings window to the Fluid Grid-specific window.
+
+**Next time:**
+* General Fluid Grid improvements.
+  * Border band artifacts
+  * Too fast
+  * Too slow
+  * Velocity multiplier
+  * Put on GPU
+  * Make 3D
+  * Figure out how density-loss is SUPPOSED to work (loss of density over time?).
+
 ## 25/03/2023
 
 **What we did:**
