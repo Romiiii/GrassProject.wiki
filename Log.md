@@ -1,5 +1,19 @@
 # Log
 
+## 06/05/2023
+
+**What we did:**
+* Introduce fans!
+* Various UI improvements
+* Find good default values for fluid grid
+
+**Next time:**
+* General Fluid Grid improvements.
+  * Border band artifacts
+  * Put on GPU
+  * Make 3D
+  * Figure out how density-loss is SUPPOSED to work (loss of density over time?).
+
 ## 08/04/2023
 
 **What we did:**
