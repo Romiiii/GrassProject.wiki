@@ -1,5 +1,20 @@
 # Log
 
+## 03/06/2023
+
+**What we did:**
+* Add fans by clicking on the patch (adjust density by scrolling and velocity is determined by the space between the points you clicked): 
+  * Added grass_math with a class for Ray and Rectangle that we use to find the intersection point of where we click. The plan is to use that position to place the fan. Currently it does not detect intersection correctly and it does not use your cursor position, just the middle of the screen and it should not happen when you are moving around.
+
+**Next time:**
+  * Border band artifacts
+  * Put on GPU
+  * Make 3D
+  * Figure out how density-loss is SUPPOSED to work (loss of density over time?)
+  * Support multiple fans
+  * Add color to the debug icon to show something useful, anything useful!!!!!!!
+  * Use an outline (or highlight or anything) to see which fan is selected when moving it/adjusting settings
+
 ## 28/05/2023
 
 **What we did:**
