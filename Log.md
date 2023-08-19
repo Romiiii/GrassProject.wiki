@@ -454,8 +454,7 @@ Continued working on the BUG with the perlin noise, we tried to solve it by look
   * Also tested how a checkerpattern influences the wind (this introduced twitching and was not helpful)
   * We removed the random rotations on the blades for simplicity
 
-### Suggestions:
-
+**Suggestions:**
 * Look at hand-in where the sampling the perlin noise worked
 * Try to render actual_pos as the vertex colors of the blades to ensure that happens correctly
 
