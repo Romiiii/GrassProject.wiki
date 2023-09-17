@@ -1,5 +1,24 @@
 # Log
 
+## 17/09/2023
+
+**What we did:**
+* Make work for mouse-mode
+* Add drag-and-drop for fan placement
+* Adjusted fan debug icon size
+
+**Next time:**
+* Fan stuff:
+  * Support multiple fans
+  * Add color to the debug icon to show something useful, anything useful!!!!!!!
+  * Use an outline (or highlight or anything) to see which fan is selected when moving it/adjusting settings
+* Fluid grid: 
+  * Border band artifacts
+  * Put on GPU
+  * Make 3D
+  * Figure out how density-loss is SUPPOSED to work (loss of density over time?)
+
+
 ## 19/08/2023
 
 **What we did:**
