@@ -1,5 +1,27 @@
 # Log
 
+
+## 17/12/2023
+
+**What we did:**
+* Add debugText function
+* Refactor to remove magic numbers
+* Make debug arrow transparent
+* Somehow fixed fan direction Z-bug
+
+
+**Next time:**
+* Fan stuff:
+  * Support multiple fans
+  * Add color to the debug icon to show something useful, anything useful!!!!!!!
+  * Use an outline (or highlight or anything) to see which fan is selected when moving 
+
+* Fluid grid: 
+  * Border band artifacts
+  * Put on GPU
+  * Make 3D
+  * Figure out how density-loss is SUPPOSED to work (loss of density over time?)
+
 ## 17/09/2023
 
 **What we did:**
