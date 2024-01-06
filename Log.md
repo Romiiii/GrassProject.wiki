@@ -1,5 +1,22 @@
 # Log
 
+## 06/01/2024
+
+**What we did:**
+* Go over multi-fan changes
+* Separate fan window
+* Up/Down arrow to change fan density
+* Add deletion and deselection of fans
+
+**Next time:**
+* Fix nested window being uninteractable
+* Fluid grid: 
+  * Border band artifacts
+  * Put on GPU
+  * Make 3D
+  * Figure out how density-loss is SUPPOSED to work (loss of density over time?)
+* Homework:
+ * 😄 READ LITERALLY ANYTHING 😸
 
 ## 17/12/2023
 
