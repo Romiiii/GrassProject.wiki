@@ -1,5 +1,20 @@
 # Log
 
+## 06/07/2024
+
+**What we did:**
+* Changed our minds about using Unity. WE ARE IMPLEMENTING TERRAIN GENERATION VIA MARCHING CUBES!!!
+* Fix nested window uninteractive issue
+* Add debug text imgui window
+* Add shouldSimulateGrass and use it
+
+**Next time:**
+* Start implementing marching cubes! 
+
+* Homework:
+ * Daniel: Implement logging
+ * Romi: Render the containing cube, and the points inside. Possibly extend with interactivity!
+
 ## 06/01/2024
 
 **What we did:**
